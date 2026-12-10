@@ -12,6 +12,6 @@ position = Vector2(0.5000005, -0.9999997)
 scale = Vector2(0.21500002, 0.03133159)
 texture = ExtResource("1_v3f5j")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=770825079]
+[node name="slimecollision" type="CollisionShape2D" parent="." unique_id=770825079]
 position = Vector2(0, -0.5)
 shape = SubResource("RectangleShape2D_6a352")

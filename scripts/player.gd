@@ -15,6 +15,7 @@ const DIVE_SPEED = 500.0
 var diving = false
 var dive_again = true
 
+# glisse ne fonctionne pas
 var acceleration = 0.01
 var slideValue = 0.01
 var fullstopValue = 15
@@ -65,6 +66,8 @@ func _physics_process(delta: float) -> void:
 	else:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 	
+	
+# glisse ne fonctionne pas
 	if _is_on_ice():
 		_movement_on_ice(direction)
 	else:
@@ -93,7 +96,7 @@ func _on_divetime_timeout() -> void:
 func _on_diveagain_timeout() -> void:
 	dive_again = true 
 
-# slide slippery machin
+# glisse ne fonctionne pas
 func _is_on_ice():
 	var collider = floor_ray_cast.get_collider()
 	
