@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://1bfa0rtm62k7"]
+
+[ext_resource type="PackedScene" uid="uid://1p4ynbuin05x" path="res://sprites/platform.tscn" id="1_uqod5"]
+[ext_resource type="PackedScene" uid="uid://cvhj1m6gf3bkh" path="res://sprites/player.tscn" id="2_f48fa"]
+
+[node name="Node2D" type="Node2D" unique_id=1386670426]
+
+[node name="platforms" type="Node" parent="." unique_id=718470644]
+
+[node name="StaticBody2D" parent="platforms" unique_id=114901860 instance=ExtResource("1_uqod5")]
+position = Vector2(212, 458)
+
+[node name="StaticBody2D2" parent="platforms" unique_id=1120238029 instance=ExtResource("1_uqod5")]
+position = Vector2(407, 508)
+
+[node name="StaticBody2D3" parent="platforms" unique_id=1734462108 instance=ExtResource("1_uqod5")]
+position = Vector2(795, 505)
+
+[node name="StaticBody2D4" parent="platforms" unique_id=1020521522 instance=ExtResource("1_uqod5")]
+position = Vector2(1012, 442)
+
+[node name="CharacterBody2D" parent="." unique_id=1675415449 instance=ExtResource("2_f48fa")]
+position = Vector2(142, 381)
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1315358490]
+zoom = Vector2(3, 3)
