@@ -3,57 +3,72 @@
 [ext_resource type="PackedScene" uid="uid://1p4ynbuin05x" path="res://sprites/platform.tscn" id="1_uqod5"]
 [ext_resource type="PackedScene" uid="uid://cvhj1m6gf3bkh" path="res://sprites/player.tscn" id="2_f48fa"]
 [ext_resource type="PackedScene" uid="uid://d04q4viwaqicr" path="res://sprites/slime.tscn" id="3_f48fa"]
+[ext_resource type="PackedScene" uid="uid://bomb4grhuvr1b" path="res://sprites/moving_platform.tscn" id="4_v2k6p"]
+[ext_resource type="PackedScene" uid="uid://dopxe3krxpqi2" path="res://sprites/obstacle.tscn" id="5_chtqv"]
 
 [node name="Node2D" type="Node2D" unique_id=1386670426]
 
 [node name="platforms" type="Node" parent="." unique_id=718470644]
 
-[node name="StaticBody2D" parent="platforms" unique_id=114901860 instance=ExtResource("1_uqod5")]
-position = Vector2(-184, -22)
-
 [node name="StaticBody2D5" parent="platforms" unique_id=168036550 instance=ExtResource("1_uqod5")]
-position = Vector2(115, 122)
+position = Vector2(92, 122.00001)
 rotation = 0.656939
 scale = Vector2(1.5590467, 0.5010312)
 
-[node name="StaticBody2D2" parent="platforms" unique_id=1120238029 instance=ExtResource("1_uqod5")]
-position = Vector2(425, 263)
-scale = Vector2(1.1599988, 1)
-
 [node name="StaticBody2D3" parent="platforms" unique_id=1734462108 instance=ExtResource("1_uqod5")]
-position = Vector2(731, 393.00003)
-rotation = 0.5989265
+position = Vector2(767, 408)
+rotation = 0.4970488
 scale = Vector2(1.459917, 0.53274655)
 
 [node name="StaticBody2D6" parent="platforms" unique_id=992018136 instance=ExtResource("1_uqod5")]
-position = Vector2(1060, 613)
-rotation = 0.5989265
+position = Vector2(1096, 628)
+rotation = 0.4970488
 scale = Vector2(1.459917, 0.53274655)
 
 [node name="StaticBody2D4" parent="platforms" unique_id=1020521522 instance=ExtResource("1_uqod5")]
-position = Vector2(1350, 740)
-
-[node name="StaticBody2D7" parent="platforms" unique_id=387251660 instance=ExtResource("1_uqod5")]
-position = Vector2(1582, 741)
-scale = Vector2(0.50996214, 1)
+position = Vector2(1406, 740)
 
 [node name="CharacterBody2D" parent="." unique_id=1675415449 instance=ExtResource("2_f48fa")]
-position = Vector2(-275, -94)
+position = Vector2(-371, -56)
 
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1315358490]
 zoom = Vector2(3, 3)
 
 [node name="SLIME" parent="." unique_id=2101362820 instance=ExtResource("3_f48fa")]
-position = Vector2(135, 97)
+position = Vector2(112.00001, 97.00001)
 rotation = 0.64786685
 scale = Vector2(2.7635982, -0.55361974)
 
 [node name="SLIME2" parent="." unique_id=1354056033 instance=ExtResource("3_f48fa")]
-position = Vector2(751, 364)
-rotation = 0.6009202
+position = Vector2(787.00006, 379)
+rotation = 0.4990425
 scale = Vector2(2.6363904, -0.7149587)
 
 [node name="SLIME3" parent="." unique_id=897569268 instance=ExtResource("3_f48fa")]
-position = Vector2(1077.0001, 578)
-rotation = 0.60482085
+position = Vector2(1113.0001, 593)
+rotation = 0.50294316
 scale = Vector2(2.6574073, -0.7149587)
+
+[node name="moving_platform" parent="." unique_id=1313900952 instance=ExtResource("4_v2k6p")]
+position = Vector2(-358.99997, -7.999999)
+scale = Vector2(0.8006196, 0.49817514)
+
+[node name="moving_platform2" parent="." unique_id=1449513998 instance=ExtResource("4_v2k6p")]
+position = Vector2(315.00006, 289.00003)
+scale = Vector2(0.8006196, 0.49817514)
+
+[node name="moving_platform3" parent="." unique_id=1530786830 instance=ExtResource("4_v2k6p")]
+position = Vector2(1589.0001, 740)
+scale = Vector2(0.24062943, 0.6859121)
+
+[node name="obstacle" parent="." unique_id=1966281629 instance=ExtResource("5_chtqv")]
+position = Vector2(501.99994, 212.99997)
+scale = Vector2(0.6189364, 0.6042499)
+
+[node name="obstacle2" parent="." unique_id=1122931354 instance=ExtResource("5_chtqv")]
+position = Vector2(-134.00012, -84.00006)
+scale = Vector2(0.6189364, 0.6042499)
+
+[node name="obstacle3" parent="." unique_id=678436029 instance=ExtResource("5_chtqv")]
+position = Vector2(1324.0001, 655.00006)
+scale = Vector2(0.6189364, 0.6042499)
