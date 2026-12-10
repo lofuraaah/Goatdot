@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://1p4ynbuin05x" path="res://sprites/platform.tscn" id="1_uqod5"]
 [ext_resource type="PackedScene" uid="uid://cvhj1m6gf3bkh" path="res://sprites/player.tscn" id="2_f48fa"]
+[ext_resource type="PackedScene" uid="uid://d04q4viwaqicr" path="res://sprites/slime.tscn" id="3_f48fa"]
 
 [node name="Node2D" type="Node2D" unique_id=1386670426]
 
@@ -24,3 +25,6 @@ position = Vector2(142, 381)
 
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1315358490]
 zoom = Vector2(3, 3)
+
+[node name="StaticBody2D" parent="." unique_id=2101362820 instance=ExtResource("3_f48fa")]
+position = Vector2(494, 464)
