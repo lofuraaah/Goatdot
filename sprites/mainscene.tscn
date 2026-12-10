@@ -32,43 +32,43 @@ position = Vector2(1406, 740)
 position = Vector2(-371, -56)
 
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1315358490]
-zoom = Vector2(3, 3)
-
-[node name="SLIME" parent="." unique_id=2101362820 instance=ExtResource("3_f48fa")]
-position = Vector2(112.00001, 97.00001)
-rotation = 0.64786685
-scale = Vector2(2.7635982, -0.55361974)
+zoom = Vector2(2.5, 2.5)
 
 [node name="SLIME2" parent="." unique_id=1354056033 instance=ExtResource("3_f48fa")]
-position = Vector2(787.00006, 379)
-rotation = 0.4990425
-scale = Vector2(2.6363904, -0.7149587)
+position = Vector2(777, 379)
+rotation = 0.4816924
+scale = Vector2(2.6363904, -6.150198)
 
-[node name="SLIME3" parent="." unique_id=897569268 instance=ExtResource("3_f48fa")]
-position = Vector2(1113.0001, 593)
-rotation = 0.50294316
-scale = Vector2(2.6574073, -0.7149587)
+[node name="SLIME3" parent="." unique_id=2101362820 instance=ExtResource("3_f48fa")]
+position = Vector2(1107, 599)
+rotation = 0.4816924
+scale = Vector2(2.6363904, -6.150198)
+
+[node name="SLIME4" parent="." unique_id=1205952585 instance=ExtResource("3_f48fa")]
+position = Vector2(103, 99.00001)
+rotation = 0.6397085
+scale = Vector2(2.6363904, -6.150198)
 
 [node name="moving_platform" parent="." unique_id=1313900952 instance=ExtResource("4_v2k6p")]
 position = Vector2(-358.99997, -7.999999)
-scale = Vector2(0.8006196, 0.49817514)
+scale = Vector2(0.43792957, 0.49817514)
 
 [node name="moving_platform2" parent="." unique_id=1449513998 instance=ExtResource("4_v2k6p")]
 position = Vector2(315.00006, 289.00003)
-scale = Vector2(0.8006196, 0.49817514)
+scale = Vector2(0.5206208, 0.49817514)
 
 [node name="moving_platform3" parent="." unique_id=1530786830 instance=ExtResource("4_v2k6p")]
 position = Vector2(1589.0001, 740)
 scale = Vector2(0.24062943, 0.6859121)
 
 [node name="obstacle" parent="." unique_id=1966281629 instance=ExtResource("5_chtqv")]
-position = Vector2(501.99994, 212.99997)
-scale = Vector2(0.6189364, 0.6042499)
+position = Vector2(430.00003, 260)
+scale = Vector2(0.319889, 0.31229848)
 
 [node name="obstacle2" parent="." unique_id=1122931354 instance=ExtResource("5_chtqv")]
-position = Vector2(-134.00012, -84.00006)
-scale = Vector2(0.6189364, 0.6042499)
+position = Vector2(-239, -36.000004)
+scale = Vector2(0.2860601, 0.28474608)
 
 [node name="obstacle3" parent="." unique_id=678436029 instance=ExtResource("5_chtqv")]
-position = Vector2(1324.0001, 655.00006)
+position = Vector2(1328, 660.99994)
 scale = Vector2(0.6189364, 0.6042499)
