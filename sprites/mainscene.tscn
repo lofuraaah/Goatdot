@@ -9,22 +9,51 @@
 [node name="platforms" type="Node" parent="." unique_id=718470644]
 
 [node name="StaticBody2D" parent="platforms" unique_id=114901860 instance=ExtResource("1_uqod5")]
-position = Vector2(212, 458)
+position = Vector2(-184, -22)
+
+[node name="StaticBody2D5" parent="platforms" unique_id=168036550 instance=ExtResource("1_uqod5")]
+position = Vector2(115, 122)
+rotation = 0.656939
+scale = Vector2(1.5590467, 0.5010312)
 
 [node name="StaticBody2D2" parent="platforms" unique_id=1120238029 instance=ExtResource("1_uqod5")]
-position = Vector2(407, 508)
+position = Vector2(425, 263)
+scale = Vector2(1.1599988, 1)
 
 [node name="StaticBody2D3" parent="platforms" unique_id=1734462108 instance=ExtResource("1_uqod5")]
-position = Vector2(795, 505)
+position = Vector2(731, 393.00003)
+rotation = 0.5989265
+scale = Vector2(1.459917, 0.53274655)
+
+[node name="StaticBody2D6" parent="platforms" unique_id=992018136 instance=ExtResource("1_uqod5")]
+position = Vector2(1060, 613)
+rotation = 0.5989265
+scale = Vector2(1.459917, 0.53274655)
 
 [node name="StaticBody2D4" parent="platforms" unique_id=1020521522 instance=ExtResource("1_uqod5")]
-position = Vector2(1012, 442)
+position = Vector2(1350, 740)
+
+[node name="StaticBody2D7" parent="platforms" unique_id=387251660 instance=ExtResource("1_uqod5")]
+position = Vector2(1582, 741)
+scale = Vector2(0.50996214, 1)
 
 [node name="CharacterBody2D" parent="." unique_id=1675415449 instance=ExtResource("2_f48fa")]
-position = Vector2(142, 381)
+position = Vector2(-275, -94)
 
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1315358490]
 zoom = Vector2(3, 3)
 
-[node name="StaticBody2D" parent="." unique_id=2101362820 instance=ExtResource("3_f48fa")]
-position = Vector2(494, 464)
+[node name="SLIME" parent="." unique_id=2101362820 instance=ExtResource("3_f48fa")]
+position = Vector2(135, 97)
+rotation = 0.64786685
+scale = Vector2(2.7635982, -0.55361974)
+
+[node name="SLIME2" parent="." unique_id=1354056033 instance=ExtResource("3_f48fa")]
+position = Vector2(751, 364)
+rotation = 0.6009202
+scale = Vector2(2.6363904, -0.7149587)
+
+[node name="SLIME3" parent="." unique_id=897569268 instance=ExtResource("3_f48fa")]
+position = Vector2(1077.0001, 578)
+rotation = 0.60482085
+scale = Vector2(2.6574073, -0.7149587)
