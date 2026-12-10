@@ -1,12 +1,43 @@
 [gd_scene format=3 uid="uid://1bfa0rtm62k7"]
 
+[ext_resource type="Texture2D" uid="uid://ccg5tk5p063xv" path="res://assets/ASSETS/paral01.png" id="1_nl3pi"]
 [ext_resource type="PackedScene" uid="uid://1p4ynbuin05x" path="res://sprites/platform.tscn" id="1_uqod5"]
 [ext_resource type="PackedScene" uid="uid://cvhj1m6gf3bkh" path="res://sprites/player.tscn" id="2_f48fa"]
+[ext_resource type="Texture2D" uid="uid://dkdnbrhxuvfr1" path="res://assets/ASSETS/paral02.png" id="2_xwyme"]
 [ext_resource type="PackedScene" uid="uid://d04q4viwaqicr" path="res://sprites/slime.tscn" id="3_f48fa"]
 [ext_resource type="PackedScene" uid="uid://bomb4grhuvr1b" path="res://sprites/moving_platform.tscn" id="4_v2k6p"]
 [ext_resource type="PackedScene" uid="uid://dopxe3krxpqi2" path="res://sprites/obstacle.tscn" id="5_chtqv"]
 
 [node name="Node2D" type="Node2D" unique_id=1386670426]
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=1643553897]
+follow_viewport_enabled = true
+
+[node name="bg" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1739305782]
+motion_scale = Vector2(0, 0)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/bg" unique_id=1190000898]
+position = Vector2(292.99997, -110.499985)
+scale = Vector2(2.017361, 1.6820987)
+texture = ExtResource("1_nl3pi")
+
+[node name="Sprite2D2" type="Sprite2D" parent="ParallaxBackground/bg" unique_id=98794547]
+position = Vector2(1152, 0)
+texture = ExtResource("1_nl3pi")
+
+[node name="clouds" type="ParallaxLayer" parent="ParallaxBackground" unique_id=648029211]
+motion_scale = Vector2(0.5, 0.5)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/clouds" unique_id=652825422]
+position = Vector2(292.99997, -110.499985)
+scale = Vector2(2.017361, 1.6820987)
+texture = ExtResource("2_xwyme")
+
+[node name="Sprite2D2" type="Sprite2D" parent="ParallaxBackground/clouds" unique_id=2001335270]
+position = Vector2(1152, 0)
+texture = ExtResource("2_xwyme")
 
 [node name="platforms" type="Node" parent="." unique_id=718470644]
 
