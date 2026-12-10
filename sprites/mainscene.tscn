@@ -51,23 +51,23 @@ scale = Vector2(2.6574073, -0.7149587)
 
 [node name="moving_platform" parent="." unique_id=1313900952 instance=ExtResource("4_v2k6p")]
 position = Vector2(-358.99997, -7.999999)
-scale = Vector2(0.8006196, 0.49817514)
+scale = Vector2(0.43792957, 0.49817514)
 
 [node name="moving_platform2" parent="." unique_id=1449513998 instance=ExtResource("4_v2k6p")]
 position = Vector2(315.00006, 289.00003)
-scale = Vector2(0.8006196, 0.49817514)
+scale = Vector2(0.5206208, 0.49817514)
 
 [node name="moving_platform3" parent="." unique_id=1530786830 instance=ExtResource("4_v2k6p")]
 position = Vector2(1589.0001, 740)
 scale = Vector2(0.24062943, 0.6859121)
 
 [node name="obstacle" parent="." unique_id=1966281629 instance=ExtResource("5_chtqv")]
-position = Vector2(501.99994, 212.99997)
-scale = Vector2(0.6189364, 0.6042499)
+position = Vector2(420.00003, 252)
+scale = Vector2(0.319889, 0.31229848)
 
 [node name="obstacle2" parent="." unique_id=1122931354 instance=ExtResource("5_chtqv")]
-position = Vector2(-134.00012, -84.00006)
-scale = Vector2(0.6189364, 0.6042499)
+position = Vector2(-254, -51)
+scale = Vector2(0.20455024, 0.19969654)
 
 [node name="obstacle3" parent="." unique_id=678436029 instance=ExtResource("5_chtqv")]
 position = Vector2(1324.0001, 655.00006)
