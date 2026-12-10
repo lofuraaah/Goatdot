@@ -2,8 +2,13 @@
 
 [ext_resource type="Script" uid="uid://du2nfbikflybo" path="res://scripts/player.gd" id="1_ekdci"]
 [ext_resource type="Texture2D" uid="uid://0sffm8tyqttu" path="res://assets/Ninja Frog/Idle (32x32).png" id="1_wf2ox"]
+[ext_resource type="Texture2D" uid="uid://2uuni7r0ks5i" path="res://assets/Ninja Frog/Fall (32x32).png" id="2_617v1"]
 [ext_resource type="Texture2D" uid="uid://nflnfa2q27hi" path="res://assets/Ninja Frog/Jump (32x32).png" id="3_617v1"]
 [ext_resource type="Texture2D" uid="uid://bnagq33wcvxsc" path="res://assets/Ninja Frog/Run (32x32).png" id="4_k7aqk"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_stq4s"]
+atlas = ExtResource("2_617v1")
+region = Rect2(0, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_8yuya"]
 atlas = ExtResource("1_wf2ox")
@@ -105,6 +110,14 @@ region = Rect2(352, 0, 32, 32)
 animations = [{
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_stq4s")
+}],
+"loop": 1,
+"name": &"dive",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_8yuya")
 }, {
 "duration": 1.0,
@@ -200,10 +213,8 @@ script = ExtResource("1_ekdci")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1185176413]
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_6a352")
-animation = &"idle"
+animation = &"dive"
 autoplay = "idle"
-frame = 9
-frame_progress = 0.8220486
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1117070344]
 position = Vector2(0, 2)
@@ -217,5 +228,14 @@ wait_time = 0.2
 
 [node name="dashagain" type="Timer" parent="." unique_id=1749504831]
 
+[node name="Node" type="Node" parent="." unique_id=692369876]
+
+[node name="divetime" type="Timer" parent="Node" unique_id=2021419621]
+
+[node name="diveagain" type="Timer" parent="Node" unique_id=1434710988]
+wait_time = 1.5
+
 [connection signal="timeout" from="dashtime" to="." method="_on_dashtime_timeout"]
 [connection signal="timeout" from="dashagain" to="." method="_on_dashagain_timeout"]
+[connection signal="timeout" from="Node/divetime" to="." method="_on_divetime_timeout"]
+[connection signal="timeout" from="Node/diveagain" to="." method="_on_diveagain_timeout"]
