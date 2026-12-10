@@ -208,3 +208,14 @@ frame_progress = 0.8220486
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1117070344]
 position = Vector2(0, 2)
 shape = SubResource("RectangleShape2D_6a352")
+
+[node name="FloorRayCast" type="RayCast2D" parent="." unique_id=1771171060]
+target_position = Vector2(0, 20)
+
+[node name="dashtime" type="Timer" parent="." unique_id=1007626439]
+wait_time = 0.2
+
+[node name="dashagain" type="Timer" parent="." unique_id=1749504831]
+
+[connection signal="timeout" from="dashtime" to="." method="_on_dashtime_timeout"]
+[connection signal="timeout" from="dashagain" to="." method="_on_dashagain_timeout"]
