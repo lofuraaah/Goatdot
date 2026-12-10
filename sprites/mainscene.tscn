@@ -32,7 +32,7 @@ position = Vector2(1406, 740)
 position = Vector2(-371, -56)
 
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1315358490]
-zoom = Vector2(3, 3)
+zoom = Vector2(2.5, 2.5)
 
 [node name="SLIME" parent="." unique_id=2101362820 instance=ExtResource("3_f48fa")]
 position = Vector2(112.00001, 97.00001)
