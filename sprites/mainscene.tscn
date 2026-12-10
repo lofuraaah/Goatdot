@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://d04q4viwaqicr" path="res://sprites/slime.tscn" id="3_f48fa"]
 [ext_resource type="PackedScene" uid="uid://bomb4grhuvr1b" path="res://sprites/moving_platform.tscn" id="4_v2k6p"]
 [ext_resource type="PackedScene" uid="uid://dopxe3krxpqi2" path="res://sprites/obstacle.tscn" id="5_chtqv"]
+[ext_resource type="PackedScene" uid="uid://dbm38l1dslher" path="res://sprites/killzone.tscn" id="6_nl3pi"]
 
 [node name="Node2D" type="Node2D" unique_id=1386670426]
 
@@ -60,7 +61,7 @@ scale = Vector2(1.459917, 0.53274655)
 position = Vector2(1406, 740)
 
 [node name="CharacterBody2D" parent="." unique_id=1675415449 instance=ExtResource("2_f48fa")]
-position = Vector2(-371, -56)
+position = Vector2(-369, -75)
 
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1315358490]
 zoom = Vector2(2.5, 2.5)
@@ -103,3 +104,6 @@ scale = Vector2(0.2860601, 0.28474608)
 [node name="obstacle3" parent="." unique_id=678436029 instance=ExtResource("5_chtqv")]
 position = Vector2(1328, 660.99994)
 scale = Vector2(0.6189364, 0.6042499)
+
+[node name="KILLZONE" parent="." unique_id=503923597 instance=ExtResource("6_nl3pi")]
+position = Vector2(-397, 376)

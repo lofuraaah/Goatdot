@@ -19,6 +19,10 @@ var acceleration = 0.01
 var slideValue = 0.01
 var fullstopValue = 15
 
+func respawn():
+	
+	self.global_position = Vector2(-371.0, -56.0)
+
 
 func _physics_process(delta: float) -> void:
 	
