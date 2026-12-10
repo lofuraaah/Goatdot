@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://dopxe3krxpqi2"]
 
-[ext_resource type="Texture2D" uid="uid://co2axjadfb7q5" path="res://icon.svg" id="1_hqesl"]
 [ext_resource type="Script" uid="uid://db4u613io7dit" path="res://sprites/obstacle.gd" id="1_jn8jl"]
+[ext_resource type="Texture2D" uid="uid://dfw0g0d3xy0of" path="res://assets/ASSETS/obstacles.jpg" id="2_jn8jl"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yotrd"]
-size = Vector2(130, 129)
+size = Vector2(130, 122)
 
 [sub_resource type="Animation" id="Animation_5a8sf"]
 resource_name = "FIRE"
@@ -50,10 +50,12 @@ script = ExtResource("1_jn8jl")
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=795158496]
 
 [node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=265318022]
-texture = ExtResource("1_hqesl")
+position = Vector2(0, -1.9999999)
+scale = Vector2(0.18773203, 0.19867705)
+texture = ExtResource("2_jn8jl")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1855725727]
-position = Vector2(0, -1.5)
+position = Vector2(0, -2)
 shape = SubResource("RectangleShape2D_yotrd")
 
 [node name="Timer" type="Timer" parent="." unique_id=149086273]

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bomb4grhuvr1b"]
 
-[ext_resource type="Texture2D" uid="uid://co2axjadfb7q5" path="res://icon.svg" id="1_61s7i"]
+[ext_resource type="Texture2D" uid="uid://disi51vfjjr0s" path="res://assets/ASSETS/plateforme.jpg" id="1_61s7i"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yotrd"]
 size = Vector2(541, 130)
@@ -49,8 +49,8 @@ _data = {
 [node name="AnimatableBody2D" type="AnimatableBody2D" parent="." unique_id=1871554202]
 
 [node name="Sprite2D" type="Sprite2D" parent="AnimatableBody2D" unique_id=1104525355]
-position = Vector2(204.5, 0)
-scale = Vector2(4.1953125, 1)
+position = Vector2(204.84372, 8.450661)
+scale = Vector2(0.68039054, 0.16217875)
 texture = ExtResource("1_61s7i")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatableBody2D" unique_id=1517739652]
